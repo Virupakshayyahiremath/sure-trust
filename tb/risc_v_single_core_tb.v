@@ -1,26 +1,4 @@
 // =============================================================================
-// RV32I Single Cycle Core — Task-Based Testbench (with Branch Unit)
-//
-// Test program:
-//   TC1  : ADDI  x1, x0, 10        → x1 = 10
-//   TC2  : ADDI  x2, x0, 20        → x2 = 20
-//   TC3  : ADD   x3, x1, x2        → x3 = 30
-//   TC4  : SUB   x4, x2, x1        → x4 = 10
-//   TC5  : AND   x5, x1, x2        → x5 = 0
-//   TC6  : OR    x6, x1, x2        → x6 = 30
-//   TC7  : SW    x1, 0(x0)         → dmem[0] = 10
-//   TC8  : LW    x7, 0(x0)         → x7 = 10
-//   TC9  : BEQ   x1, x1, +8        → branch taken, word9 skipped
-//   TC10 : BNE   x1, x2, +8        → branch taken (x1!=x2), word11 skipped
-//   TC11 : ADDI  x11, x0, 5        → x11 = 5  (for BLT test)
-//   TC12 : BLT   x11, x1, +8       → branch taken (5<10), word13 skipped
-//   TC13 : BGE   x1,  x11, +8      → branch taken (10>=5), word14 skipped
-//   TC14 : JAL   x8,  +8           → x8=PC+4, jump, word15 skipped
-//   TC15 : LUI   x9,  0xABCDE      → x9 = 0xABCDE000
-//   TC16 : AUIPC x10, 1            → x10 = PC + 0x1000
-// =============================================================================
-
-// =============================================================================
 // RV32I Single Cycle Core - Task-Based Testbench (with Branch Unit)
 //
 // Test program:

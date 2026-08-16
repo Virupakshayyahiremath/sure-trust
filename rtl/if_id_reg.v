@@ -1,6 +1,5 @@
 // =============================================================================
 // IF/ID Pipeline Register
-// Signal names match single-cycle submodule ports exactly
 // =============================================================================
 module if_id_reg (
     input         clk,

@@ -1,6 +1,5 @@
 // =============================================================================
 // RV32I 5-Stage Pipeline — Top Module (Step 2: With Hazard Unit)
-// All signal names match your single-cycle submodule ports exactly
 // Stages: IF → ID → EX → MEM → WB
 // Hazard unit handles: forwarding, load-use stall, branch flush
 // =============================================================================

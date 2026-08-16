@@ -1,6 +1,5 @@
 // =============================================================================
 // EX/MEM Pipeline Register
-// Signal names match single-cycle submodule ports exactly
 // =============================================================================
 module ex_mem_reg (
     input         clk,

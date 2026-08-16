@@ -1,5 +1,5 @@
 // =============================================================================
-// RV32I 5-Stage Pipeline — Task-Based Testbench
+// RV32I 5-Stage Pipeline
 //
 // Key difference from single-cycle TB:
 //   Each instruction takes 5 cycles to complete (IF→ID→EX→MEM→WB)

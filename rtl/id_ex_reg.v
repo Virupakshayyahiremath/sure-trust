@@ -1,8 +1,5 @@
 // =============================================================================
 // ID/EX Pipeline Register
-// Signal names match single-cycle submodule ports exactly
-// Control signal names use _out suffix from control_unit outputs
-// Datapath signal names use same names as single-cycle internal wires
 // =============================================================================
 module id_ex_reg (
     input         clk,

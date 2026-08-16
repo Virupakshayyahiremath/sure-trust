@@ -60,7 +60,7 @@ module control_unit (
     localparam XOR  = 4'b0100;
     localparam SLL  = 4'b0101;
     localparam SRL  = 4'b0110;
-        localparam SRA  = 4'b0111;
+    localparam SRA  = 4'b0111;
     localparam SLT  = 4'b1000;
     localparam SLTU = 4'b1001;
 
@@ -90,7 +90,7 @@ module control_unit (
             //==================================================
             7'b0110011: begin
                 reg_wen_out = 1'b1;
-                                case (funct3)
+                case (funct3)
                     3'b000: alu_control_out = (funct7 == 7'b0100000) ? SUB : ADD;
                     3'b001: alu_control_out = SLL;
                     3'b010: alu_control_out = SLT;
@@ -210,7 +210,7 @@ module control_unit (
             // ALU computes: rs1 + I-imm → jump target
             // wb = PC+4 (link address)
             //==================================================
-                        7'b1100111: begin
+            7'b1100111: begin
                 reg_wen_out     = 1'b1;
                 imm_src_out     = 1'b0;     // operand A = RD1
                 alu_src_out     = 1'b1;     // operand B = Imm
@@ -239,7 +239,7 @@ module control_unit (
             // ALU computes: PC + U-imm
             // wb = AUIPC result (result_src=100)
             //==================================================
-                        7'b0010111: begin
+            7'b0010111: begin
                 reg_wen_out     = 1'b1;
                 imm_src_out     = 1'b1;     // imm adder uses PC
                 alu_imm_src_out = 1'b1;     // ALU uses PC

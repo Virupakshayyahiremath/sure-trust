@@ -1,6 +1,5 @@
 // =============================================================================
 // MEM/WB Pipeline Register
-// Signal names match single-cycle submodule ports exactly
 // =============================================================================
 module mem_wb_reg (
     input         clk,
